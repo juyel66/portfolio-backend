@@ -9,6 +9,24 @@ Live :
 ```
 https://humayun-portfolio-and-blog-website.vercel.app
 ```
+```
+NODE_ENV=development
+PORT=8080
+# DATABASE_URL=mongodb+srv://portfolio1:NaL8uFK4V4xDaa24@cluster0.uij78.mongodb.net/my-portfolio?retryWrites=true&w=majori                  ty&appName=Cluster0
+DATABASE_URL=mongodb+srv://portfolio1:NaL8uFK4V4xDaa24@juyel.zm7wayi.mongodb.net/?retr              yWrites=true&w=majority&appName=JUYEL
+EMAIL="mdhumayunkabirbd333@gmail.com"
+APP_PASS="ziukjcapqrfnvkza"
+
+
+BCRYPT_SALT_ROUNDS=12
+JWT_ACCESS_SECRET=f47e8d5c3b9a2e6d0a1c8d3e4f5b7a6c9d2b1e0f3a4e7d6
+JWT_REFRESH_SECRET=c4e9a7d6f2b5a8c3d1e0b6a2f3d9e7f5b8a6c0d4e2f1c3a7
+JWT_ACCESS_EXPIRES_IN=1d
+JWT_REFRESH_EXPIRES_IN=365d
+
+STORE_ID=humay679766906f0c4
+STORE_PASS=humay679766906f0c4@ssl
+```
 
 # 🔹 Features
 
